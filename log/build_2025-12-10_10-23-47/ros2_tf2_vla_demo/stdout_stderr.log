@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing ros2_tf2_vla_demo.egg-info/PKG-INFO
+writing dependency_links to ros2_tf2_vla_demo.egg-info/dependency_links.txt
+writing entry points to ros2_tf2_vla_demo.egg-info/entry_points.txt
+writing requirements to ros2_tf2_vla_demo.egg-info/requires.txt
+writing top-level names to ros2_tf2_vla_demo.egg-info/top_level.txt
+reading manifest file 'ros2_tf2_vla_demo.egg-info/SOURCES.txt'
+writing manifest file 'ros2_tf2_vla_demo.egg-info/SOURCES.txt'
+running build_ext
+Creating /media/dubhe/store/sim/tf2_demo/install/ros2_tf2_vla_demo/lib/python3.10/site-packages/ros2-tf2-vla-demo.egg-link (link to .)
+Installing fake_detector script to /media/dubhe/store/sim/tf2_demo/install/ros2_tf2_vla_demo/lib/ros2_tf2_vla_demo
+Installing moving_object_broadcaster script to /media/dubhe/store/sim/tf2_demo/install/ros2_tf2_vla_demo/lib/ros2_tf2_vla_demo
+Installing static_camera_broadcaster script to /media/dubhe/store/sim/tf2_demo/install/ros2_tf2_vla_demo/lib/ros2_tf2_vla_demo
+Installing tf_listener script to /media/dubhe/store/sim/tf2_demo/install/ros2_tf2_vla_demo/lib/ros2_tf2_vla_demo
+
+Installed /media/dubhe/store/sim/tf2_demo/build/ros2_tf2_vla_demo
+running symlink_data

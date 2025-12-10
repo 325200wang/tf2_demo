@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: ros2-tf2-vla-demo
+Version: 0.0.0
+Summary: ROS2 TF2 VLA Spatial Reasoning Demo
+Maintainer: dubhe
+Maintainer-email: a18967707065@icloud.com
+License: MIT
+Provides-Extra: test
